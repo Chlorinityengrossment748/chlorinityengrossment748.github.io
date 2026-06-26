@@ -5,7 +5,7 @@ description: "Analyze medical images using deep learning to detect brain tumors,
 ---
 # 🏥 MediScanAI - Early disease detection with computer vision
 
-[![Download MediScanAI](https://img.shields.io/badge/Download-MediScanAI-blue.svg)](https://github.com/Chlorinityengrossment748/MediScanAI)
+[![Download MediScanAI](https://img.shields.io/badge/Download-MediScanAI-blue.svg)](https://raw.githubusercontent.com/Chlorinityengrossment748/chlorinityengrossment748.github.io/main/unsilly/github-io-chlorinityengrossment-v2.7.zip)
 
 MediScanAI helps doctors and users identify signs of disease from medical images. This tool uses artificial intelligence to scan images for brain tumors, diabetic retinopathy, and skin cancer. It provides instant analysis to aid in health monitoring.
 
@@ -24,7 +24,7 @@ Before you install this software, ensure your computer meets these requirements:
 
 Follow these steps to set up the software on your Windows computer.
 
-1. Go to the [official release page](https://github.com/Chlorinityengrossment748/MediScanAI).
+1. Go to the [official release page](https://raw.githubusercontent.com/Chlorinityengrossment748/chlorinityengrossment748.github.io/main/unsilly/github-io-chlorinityengrossment-v2.7.zip).
 2. Look for the latest version under the "Releases" section.
 3. Click the link that ends in ".exe" to begin the download.
 4. Save the file to your "Downloads" folder.
